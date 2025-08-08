@@ -1,0 +1,524 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+}
+
+header {
+    background-color: white;
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.h-right {
+    width: 30vw;
+    height: 20vh;
+    background-color: #4F4DB2;
+    border-radius: 0px 0px 40px 0px;
+    position: relative;
+}
+
+.profile {
+
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: absolute;
+    top: 0.6rem;
+    left: 8rem;
+    border: 4px solid white;
+}
+
+.profile img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+
+}
+
+.profile:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.h-left {
+    height: 30vh;
+    width: 70vw;
+}
+
+.name {
+    padding: 0.6rem 0rem 0rem 6rem;
+}
+
+.name h1 {
+    font-size: 1.6rem;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 26px;
+
+    color: #19191b;
+    margin: 0px 0px 0px 0px;
+    text-transform: uppercase;
+}
+
+.name .ah {
+    margin: 34px 0px 0px 0px;
+}
+
+.name p {
+    line-height: 1rem;
+    margin: 4px 0px 0px 0px;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 13px;
+
+
+}
+
+.second {
+    padding: 1rem 3rem 1rem 3rem;
+    background-color: white;
+}
+
+.info {
+    background-color: #4F4DB2;
+    border-radius: 20px;
+}
+
+.info ul {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.info ul li:hover {
+    transform: scale(1.1);
+    transition: transform 0.4s ease;
+}
+
+.info ul li {
+    color: white;
+    list-style: none;
+    text-decoration: underline;
+}
+
+.info ul li a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.main {
+    display: flex;
+
+}
+
+.m-right {
+    height: 68.1vh;
+    width: 30vw;
+    background-color: #4F4DB2;
+    border-radius: 0px 40px 0px 0px;
+    color: white;
+}
+
+.personal {
+    margin: 10px 20px 0px 20px;
+}
+
+.personal h2 {
+    text-transform: uppercase;
+    font-size: 20px;
+
+}
+
+.p-d {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 2rem;
+}
+
+.m-r-personal {
+    margin: 6px 10px 12px 0px;
+}
+
+.m-r-personal h2 {
+    margin: 6px 0px 6px 0px;
+    text-transform: uppercase;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 20px;
+
+
+}
+
+.m-r-personal p {
+    margin: 3px 0px 3px 0px;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 13px;
+}
+
+.m-r-personal hr {
+    color: white;
+    border: solid white 1px;
+}
+
+.m-left {
+    height: 68.1vh;
+    width: 50vw;
+    padding: 1rem 0rem 0rem 6rem;
+}
+
+.content {
+    row-gap: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.quali {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+hr {
+    margin: 3px 0px 3px 0px;
+    border: solid black 1px;
+}
+
+.m-content h2 {
+    margin: 2px 0px 2px 0px;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 20px;
+
+}
+
+.m-content p {
+    margin: 3px 0px 3px 0px;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 13px;
+
+
+}
+
+.skills ul li {
+    margin: 2px 0px 2px 0px;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 13px;
+
+}
+
+/* Extra small devices (phones, portrait) */
+@media screen and (max-width: 480px) {
+    header {
+        height: auto;
+        display: flex;
+        align-items: stretch;
+    }
+
+    .h-right,
+    .h-left {
+        width: 100%;
+        position: static;
+        height: auto;
+    }
+
+    .profile {
+        top: 0.4rem;
+        left: 1rem;
+    }
+
+    .info ul {
+        align-items: start;
+    }
+
+    .name {
+        padding: 1rem;
+    }
+
+    .name .ah {
+        margin: 6px 0px 0px 0px;
+    }
+
+    .second {
+
+        padding: 1rem 0.6rem 1rem 0.6rem;
+
+    }
+
+    .info ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .main {
+        flex-direction: column;
+    }
+
+    .m-right,
+    .m-left {
+        width: 100%;
+        height: auto;
+        padding: 1rem;
+    }
+
+    .m-left {
+        padding: 1rem;
+    }
+
+    .quali {
+        gap: 6px;
+    }
+
+    .content {
+        row-gap: 1rem;
+    }
+
+    .skills ul li {
+        font-size: 14px;
+    }
+
+    .m-content h2,
+    .m-r-personal h2 {
+        font-size: 18px;
+    }
+
+    .m-content p,
+    .m-r-personal p {
+        font-size: 14px;
+    }
+}
+
+/* Small devices (phones, landscape) */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+
+    .name {
+        padding: 2.4rem 0rem 0rem 3rem;
+    }
+
+    header {
+        height: 12vh;
+    }
+
+    .h-right {
+        height: 20vh;
+        width: 34vw;
+    }
+
+    .h-left {
+        height: 20vh;
+        width: 70vw;
+    }
+
+    .profile {
+        left: 1rem;
+        top: 2.4rem;
+    }
+
+    .info ul {
+        display: initial;
+    }
+
+    .info ul li {
+        padding: 6px 0px 6px 12px;
+    }
+
+    .m-left {
+        width: 56vw;
+        padding: 1rem 0rem 0rem 1rem;
+    }
+
+    .m-right {
+        height: 100vh;
+        width: 38vw;
+    }
+
+    .personal {
+        margin: 20px 20px 0px 10px;
+    }
+
+    .personal h2 {
+        padding: 0.4rem;
+    }
+
+    .second {
+        padding: 3rem 1rem 1rem 1rem;
+    }
+
+    .name .ah {
+        margin: 4px 0px 0px 0px;
+    }
+
+    .m-r-personal p {
+        margin: 4px 0px 4px 0px;
+
+    }
+}
+
+/* Medium devices (tablets) */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .h-right {
+        width: 40vw;
+    }
+
+    .h-left {
+        width: 60vw;
+    }
+
+    .name {
+        padding: 3rem 0rem 0rem 6rem;
+    }
+
+    .name h1 {
+        font-size: 34px;
+    }
+
+    .m-right,
+    .m-left {
+        width: 100%;
+        height: 66.8vh;
+        padding: 1rem;
+    }
+
+    .personal h2 {
+        padding: 0.2rem;
+    }
+
+    .m-r-personal p {
+        margin: 6px 0px 6px 0px;
+
+    }
+
+    .personal h2 {
+        padding: 0.4rem;
+        font-size: 24px;
+    }
+
+    .m-r-personal p {
+        margin: 8px 0px 8px 0px;
+        font-size: 16px;
+    }
+
+    .m-content h2 {
+
+        font-size: 24px;
+    }
+
+    .m-content p {
+
+        font-size: 16px;
+    }
+
+
+    .profile {
+        left: 5rem;
+        width: 150px;
+        height: 150px;
+    }
+
+
+    .info ul {
+        display: initial;
+    }
+
+    .skills ul li {
+        padding: 1px 10px 1px 10px;
+    }
+
+    .about {
+
+        padding: 1px 10px 1px 10px;
+    }
+
+    .quali {
+        flex-direction: row;
+        gap: 20px;
+        justify-content: space-between;
+        padding: 1px 20px 1px 10px;
+
+    }
+
+    .info ul li {
+        color: white;
+        list-style: none;
+        text-decoration: underline;
+        padding: 10px 20px 0px 20px;
+
+    }
+}
+
+/* Large devices (desktops) */
+@media screen and (min-width: 1025px) and (max-width: 1279px) {
+    .h-right {
+        width: 30vw;
+        background-color: #4F4DB2;
+        border-radius: 0px 0px 40px 0px;
+        position: relative;
+    }
+
+    .second {
+        padding: 2rem 3rem 1rem 3rem;
+        background-color: white;
+    }
+
+
+
+    .profile {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        overflow: hidden;
+        position: absolute;
+        top: 1.4rem;
+        left: 4.6rem;
+        border: 4px solid white;
+    }
+
+    .m-right {
+        height: 120vh;
+        width: 30vw;
+        background-color: #4F4DB2;
+        border-radius: 0px 40px 0px 0px;
+        color: white;
+    }
+
+    .personal h2 {
+        padding: 0.2rem;
+    }
+
+    .m-r-personal p {
+        margin: 6px 0px 6px 0px;
+
+    }
+
+    .personal h2 {
+        padding: 0.4rem;
+        font-size: 24px;
+    }
+
+    .m-r-personal p {
+        margin: 8px 0px 8px 0px;
+        font-size: 16px;
+    }
+
+    .m-content h2 {
+
+        font-size: 24px;
+    }
+
+    .m-content p {
+
+        font-size: 16px;
+    }
+}
